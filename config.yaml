@@ -1,0 +1,23 @@
+server:
+  port: 8003
+  mode: "debug"
+  shutdown_timeout: 5s
+
+logger:
+  dir: log                                  # DO NOT EDIT!
+  file_name: core-manager-api
+  max_backups: 0                            # set 0 for unlimited backups
+  max_size: 10                              # in mb
+  max_age: 90                               # in days, set 0 for unlimited days
+  compress: true
+  local_time: true
+  level: debug                              # debug, info, warn, error: true
+
+postgres:
+  host: sgp.domcloud.co
+  port: 5432
+  username: trusty-employ-cav
+  password: wkc(Aw9K8H)_4Tm8T6
+  database: trusty_employ_cav_db
+  options:
+    - sslmode=disable
